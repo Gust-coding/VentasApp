@@ -1,0 +1,15 @@
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\bin\Debug\net8.0\TiendaRopa.Application.deps.json
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\bin\Debug\net8.0\TiendaRopa.Application.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\bin\Debug\net8.0\TiendaRopa.Application.pdb
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\bin\Debug\net8.0\TiendaRopa.Domain.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\bin\Debug\net8.0\TiendaRopa.Domain.pdb
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.csproj.AssemblyReference.cache
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.AssemblyInfoInputs.cache
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.AssemblyInfo.cs
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.csproj.CoreCompileInputs.cache
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRo.4EED1F2C.Up2Date
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\refint\TiendaRopa.Application.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\TiendaRopa.Application.pdb
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Application\obj\Debug\net8.0\ref\TiendaRopa.Application.dll

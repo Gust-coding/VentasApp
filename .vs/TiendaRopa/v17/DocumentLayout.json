@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\producto\\commands\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\producto\\commands\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73290CFC-C986-4AF0-9277-C2E824A33C7D}|TiendaRopa.Infrastructure\\TiendaRopa.Infrastructure.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73290CFC-C986-4AF0-9277-C2E824A33C7D}|TiendaRopa.Infrastructure\\TiendaRopa.Infrastructure.csproj|solutionrelative:tiendaropa.infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\producto\\commands\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\producto\\commands\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F164164-836C-48E1-9589-BBA038DC3CCB}|TiendaRopa.Api\\TiendaRopa.Api.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.api\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F164164-836C-48E1-9589-BBA038DC3CCB}|TiendaRopa.Api\\TiendaRopa.Api.csproj|solutionrelative:tiendaropa.api\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F164164-836C-48E1-9589-BBA038DC3CCB}|TiendaRopa.Api\\TiendaRopa.Api.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F164164-836C-48E1-9589-BBA038DC3CCB}|TiendaRopa.Api\\TiendaRopa.Api.csproj|solutionrelative:tiendaropa.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\producto\\commands\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\producto\\commands\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\producto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\producto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73290CFC-C986-4AF0-9277-C2E824A33C7D}|TiendaRopa.Infrastructure\\TiendaRopa.Infrastructure.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73290CFC-C986-4AF0-9277-C2E824A33C7D}|TiendaRopa.Infrastructure\\TiendaRopa.Infrastructure.csproj|solutionrelative:tiendaropa.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\common\\interfaces\\idbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\common\\interfaces\\idbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\producto\\queries\\getallproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\producto\\queries\\getallproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|c:\\users\\janus\\desktop\\sistema_pos\\tiendaropa.application\\producto\\queries\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A1169C-9EBC-43E5-BDA3-7ACBABA1FE9D}|TiendaRopa.Application\\TiendaRopa.Application.csproj|solutionrelative:tiendaropa.application\\producto\\queries\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Commands\\DeleteProductCommand.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Producto\\Commands\\DeleteProductCommand.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Commands\\DeleteProductCommand.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Producto\\Commands\\DeleteProductCommand.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:03:12.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Commands\\UpdateProductCommand.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Producto\\Commands\\UpdateProductCommand.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Commands\\UpdateProductCommand.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Producto\\Commands\\UpdateProductCommand.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:39:33.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Api\\Program.cs",
+              "RelativeToolTip": "TiendaRopa.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:11:14.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Commands\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Producto\\Commands\\CreateProductCommand.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Commands\\CreateProductCommand.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Producto\\Commands\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:25:35.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Api\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Api\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Api\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "TiendaRopa.Api\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:21:32.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetProductByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Queries\\GetProductByIdQuery.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Producto\\Queries\\GetProductByIdQuery.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Queries\\GetProductByIdQuery.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Producto\\Queries\\GetProductByIdQuery.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:17:08.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TiendaRopa.Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:07:23.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Common\\Interfaces\\IDbContext.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Common\\Interfaces\\IDbContext.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Common\\Interfaces\\IDbContext.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Common\\Interfaces\\IDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:52:06.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllProductsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Queries\\GetAllProductsQuery.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Producto\\Queries\\GetAllProductsQuery.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\Queries\\GetAllProductsQuery.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Producto\\Queries\\GetAllProductsQuery.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T22:28:10.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\ProductoDto.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Application\\Producto\\ProductoDto.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Application\\Producto\\ProductoDto.cs",
+              "RelativeToolTip": "TiendaRopa.Application\\Producto\\ProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T22:27:40.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "TiendaRopa.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Janus\\Desktop\\Sistema_POS\\TiendaRopa.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "TiendaRopa.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:53:02.861Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

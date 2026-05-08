@@ -1,0 +1,11 @@
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\bin\Debug\net8.0\TiendaRopa.Domain.deps.json
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\bin\Debug\net8.0\TiendaRopa.Domain.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\bin\Debug\net8.0\TiendaRopa.Domain.pdb
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\TiendaRopa.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\TiendaRopa.Domain.AssemblyInfoInputs.cache
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\TiendaRopa.Domain.AssemblyInfo.cs
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\TiendaRopa.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\TiendaRopa.Domain.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\refint\TiendaRopa.Domain.dll
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\TiendaRopa.Domain.pdb
+C:\Users\Janus\Desktop\Sistema_POS\TiendaRopa.Domain\obj\Debug\net8.0\ref\TiendaRopa.Domain.dll
